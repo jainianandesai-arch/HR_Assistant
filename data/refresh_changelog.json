@@ -1,5 +1,19 @@
 [
   {
+    "detected_at": "2026-12-04T17:49:48.415250+00:00",
+    "jurisdiction": "Nova Scotia",
+    "topic": "Minimum Wage",
+    "url": "https://novascotia.ca/lae/employmentrights/minimumwage.asp",
+    "similarity": 0.958
+  },
+  {
+    "detected_at": "2026-12-04T17:49:48.415250+00:00",
+    "jurisdiction": "Prince Edward Island",
+    "topic": "Employment Standards",
+    "url": "https://www.princeedwardisland.ca/en/topic/employment-standards",
+    "similarity": 0.802
+  },
+  {
     "detected_at": "2026-12-03T11:05:37.612816+00:00",
     "jurisdiction": "Prince Edward Island",
     "topic": "Employment Standards",
