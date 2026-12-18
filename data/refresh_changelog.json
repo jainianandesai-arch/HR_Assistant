@@ -1,5 +1,12 @@
 [
   {
+    "detected_at": "2026-12-18T15:44:10.145861+00:00",
+    "jurisdiction": "Northwest Territories",
+    "topic": "Employment Standards",
+    "url": "https://www.ece.gov.nt.ca/en/services/employment-standards",
+    "similarity": 0.021
+  },
+  {
     "detected_at": "2026-12-16T19:23:21.384743+00:00",
     "jurisdiction": "Prince Edward Island",
     "topic": "Employment Standards",
